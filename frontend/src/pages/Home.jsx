@@ -3,7 +3,7 @@ import axios from 'axios';
 import Production from '../components/Production';
 import ProductModal from '../components/ProductModal';
 
-const API = 'http://localhost:5000/api';
+const API = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
 const CATEGORIES = ['All', 'Electronics', 'Fashion', 'Home'];
 
 export default function Home({ onAddToCart, onBuyNow }) {
